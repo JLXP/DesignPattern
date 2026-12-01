@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DesignPatterns.Models")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+82a0b9daebf6b77f93e34e9e2a9b791b8bf0c077")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f836edf8a92a564e1fdd77e77d428f1018efbf62")]
 [assembly: System.Reflection.AssemblyProductAttribute("DesignPatterns.Models")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DesignPatterns.Models")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -20,10 +20,11 @@ public partial class AppDbContext : DbContext
     {
         modelBuilder.Entity<Beer>(entity =>
         {
-            entity.HasKey(e => e.BeerId).HasName("PK__Beer__293C94BFD72F478C");
+            entity.HasKey(e => e.BeerId).HasName("PK_Beer_BeerId");
 
             entity.ToTable("Beer");
 
+            entity.Property(e => e.BrandId).HasDefaultValueSql("(newid())", "DF_Beer_BrandId");
             entity.Property(e => e.Name)
                 .HasMaxLength(100)
                 .IsUnicode(false);
@@ -34,10 +35,11 @@ public partial class AppDbContext : DbContext
 
         modelBuilder.Entity<Brand>(entity =>
         {
-            entity.HasKey(e => e.BrandId).HasName("PK__Brand__DAD4F05EB53DAB82");
+            entity.HasKey(e => e.BrandId).HasName("PK_Brand_BrandId");
 
             entity.ToTable("Brand");
 
+            entity.Property(e => e.BrandId).HasDefaultValueSql("(newid())", "DF_Brand_BrandId");
             entity.Property(e => e.Name)
                 .HasMaxLength(100)
                 .IsUnicode(false);
