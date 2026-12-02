@@ -1,6 +1,7 @@
 
 namespace DesignPattern.RepositoryPattern
 {
+//public repository
     public interface IRepository<TEntity>
     {
         IEnumerable<TEntity> Get();
